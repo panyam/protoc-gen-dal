@@ -1,3 +1,4 @@
+// Deprecated: moved to github.com/panyam/protokit/dal. Use github.com/panyam/protokit/dal v0.1.0 or later.
 module github.com/panyam/protoc-gen-dal
 
 go 1.24.6

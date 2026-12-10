@@ -1,5 +1,11 @@
 # protoc-gen-dal
 
+> **Moved.** This generator now lives in [panyam/protokit](https://github.com/panyam/protokit/tree/main/dal) as the Go module `github.com/panyam/protokit/dal`. This repo is archived and gets no more releases.
+>
+> - Imports: `github.com/panyam/protoc-gen-dal/...` becomes `github.com/panyam/protokit/dal/...`.
+> - Install: `go install github.com/panyam/protokit/dal/cmd/protoc-gen-dal-gorm@latest`.
+> - Annotations on BSR: `buf.build/protokit/dal`. The proto package and import paths are unchanged.
+
 Protocol Buffer compiler plugins for generating Data Access Layer code. Converts between API messages (clean, transport-focused) and database entities (storage-optimized).
 
 ## Overview
